@@ -57,4 +57,4 @@ This project demonstrates a **Role-Based Access Control (RBAC)** implementation 
 
 ---
 
-
+Run mvn spring-boot:run
